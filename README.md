@@ -27,7 +27,7 @@
 <h1 align="right">$${\color{#587195}" MyㅤDestinyㅤFufilled!, " }$$</h1>
 
   <details>
-         <summary> $${\color{#587195}"          Int " }$$</summary>
+          <summary> $${\color{#587195}"          Int " }$$</summary>
   ㅤ
  <p align="right">  $${\color{#587195} Napalex,ㅤNapolington,ㅤMurvout, }$$
    
@@ -41,6 +41,21 @@
 
  </p>
 </details>
+
+<h1 align="center">$${\color{#712D2F}"ㅤAㅤsnakeㅤeatingㅤitsㅤtailㅤ" }$$</h1>
+ <details>
+ <summary> $${\color{#712D2F}"          willㅤalwaysㅤbendㅤ" }$$</summary>
+  ㅤ
+ <p align="center">  **Rentry**
+
+ <p align="center">
+  <img width="300" height="300" src="https://github.com/FourthCoalition/FourthCoalition/blob/main/Untitled117_20261128190403.png?raw=true/460/300">
+</p>
+
+ </p>
+</details>
+
+
 
 
 

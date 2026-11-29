@@ -19,18 +19,14 @@
  </p>
 </details>
 
-# $${\color{#D8DCE2}" MyㅤDestinyㅤFufilled!, " }$$
+<h1 align="right">$${\color{#587195}" MyㅤDestinyㅤFufilled!, " }$$</h1>
 
-<details>
-  <summary> $${\color{#D8DCE2}" IㅤWillㅤ! " }$$</summary>
+  <details>
+         <summary> $${\color{#587195}"          Int " }$$</summary>
   ㅤ
- <p align="left">  $${\color{#D8DCE2} ㅤ  ׅ    ۫   ::        ꒰     AleksㅤorㅤSolo ⠀੭       ֹ      ̹ ̜ㅤ}$$
-
-   $${\color{#D8DCE2}.            ——  16yoㅤ.ㅤSys  .ㅤAlexander Kin ·̩͙ }$$
-       
-  $${\color{#D8DCE2}        ၇ৎㅤ˖ㅤ࣪ㅤISTPㅤㅤﾉㅤㅤSP/SOㅤ5W4ㅤ514 }$$
-          
- $${\color{#D8DCE2}              HyㅤノㅤHym }$$
+ <p align="right">  $${\color{#587195} Napalex,ㅤNapolington,ㅤMurvout, }$$
+   
+ <p align="right"> $${\color{#587195}   OtherㅤNapowarsㅤKinsㅤ}$$
 
  </p>
 </details>

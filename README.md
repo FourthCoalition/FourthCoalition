@@ -36,7 +36,7 @@
  <p align="right"> $${\color{#587195}   Prurus, FE x REㅤ(BOTH ARE FOR COUNTRYHUMANS) }$$
 
  <p align="right">
-  <img width="300" height="300" src="https://github.com/FourthCoalition/FourthCoalition/blob/main/Untitled117_20261128190319.png?raw=true/460/300">
+  <img width="300" height="300" src="https://github.com/FourthCoalition/FourthCoalition/blob/main/Untitled117_20261128190403.png?raw=true/460/300">
 </p>
 
  </p>

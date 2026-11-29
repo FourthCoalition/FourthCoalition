@@ -43,10 +43,9 @@
 </details>
 
 <h1 align="center">$${\color{#712D2F}"ㅤAㅤsnakeㅤeatingㅤitsㅤtailㅤ" }$$</h1>
- <details>
- <summary> $${\color{#712D2F}"          willㅤalwaysㅤbendㅤ" }$$</summary>
+ <p align="center"> $${\color{#712D2F}"          willㅤalwaysㅤbendㅤ" }$$</summary>
   ㅤ
- <p align="center">  **Rentry**
+ <p align="center">  [RENTRY](https://rentry.co/TzarAlexanderI) [ATABOOK](https://macandcheese.atabook.org) ART BY FREAKYZIAA ON TIKTOK !!
 
  <p align="center">
   <img width="300" height="300" src="https://github.com/FourthCoalition/FourthCoalition/blob/main/Untitled117_20261128190403.png?raw=true/460/300">

@@ -3,10 +3,19 @@
 </p>
 
 
-<p align="center">text here</p>
+# $${\color{#D8DCE2}" AndㅤCompleteㅤIt, " }$$
 
+<details>
+  <summary> $${\color{#D8DCE2}" IㅤWillㅤ! " }$$</summary>
+  ㅤ
+ <p align="left">  $${\color{#486185} ㅤ  ׅ    ۫   𐂯ᩙ᩠𓏼  name  ׄ   ♡゙    ̹ ̜ㅤ
+.           𓎟 𓎟 𓎟 𓎟 𓎟 𓎟
+         info   .   0_0 ♡   .   mbti e
+           e   prns  ノ  prns
 
-$${\color{#D8DCE2}Text }$$
+꒰ ⋆ search “rienslove” 4 more . 𓆩♡𓆪  }$$ </p>
+</details>
+
 
 
 

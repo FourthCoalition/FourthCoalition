@@ -3,7 +3,7 @@
 </p>
 
 
-# $${\color{#D8DCE2}" AndㅤCompleteㅤIt, " }$$
+# $${\color{#D8DCE2}" AndㅤCompleteㅤIt, " }$$  
 
 <details>
   <summary> $${\color{#D8DCE2}" IㅤWillㅤ! " }$$</summary>
@@ -17,6 +17,11 @@
  $${\color{#D8DCE2}              HyㅤノㅤHym }$$
 
  </p>
+
+ <p align="right">
+  <img width="300" height="300" src="https://github.com/FourthCoalition/FourthCoalition/blob/main/Untitled117_20261128190319.png?raw=true/460/300">
+</p>
+
 </details>
 
 <h1 align="right">$${\color{#587195}" MyㅤDestinyㅤFufilled!, " }$$</h1>

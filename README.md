@@ -28,6 +28,8 @@
    
  <p align="right"> $${\color{#587195}   OtherㅤNapowarsㅤKinsㅤ}$$
 
+ <p align="right"> $${\color{#587195}   Prurus, FE x REㅤ(BOTH ARE FOR COUNTRYHUMANS) }$$
+
  </p>
 </details>
 

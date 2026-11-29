@@ -6,6 +6,7 @@
 <p align="center">text here</p>
 
 
+$${\color{#D8DCE2}Text }$$
 
 
 

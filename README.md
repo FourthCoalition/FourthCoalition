@@ -55,7 +55,7 @@
  ART BY FREAKYZIAA ON TIKTOK !!
 
  <p align="center">
-  <img width="300" height="300" src="https://github.com/FourthCoalition/FourthCoalition/blob/main/Untitled117_20261128190403.png?raw=true/460/300">
+  <img width="300" height="300" src="https://github.com/FourthCoalition/FourthCoalition/blob/main/Untitled117_20261128190214.png?raw=true/460/300">
 </p>
 
  </p>

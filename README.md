@@ -8,12 +8,15 @@
 <details>
   <summary> $${\color{#D8DCE2}" IㅤWillㅤ! " }$$</summary>
   ㅤ
- <p align="left">  $${\color{#486185} ㅤ  ׅ    ۫   𐂯ᩙ᩠𓏼  name  ׄ   ♡゙    ̹ ̜ㅤ
-.           𓎟 𓎟 𓎟 𓎟 𓎟 𓎟
-         info   .   0_0 ♡   .   mbti e
-           e   prns  ノ  prns
+ <p align="left">  $${\color{#D8DCE2} ㅤ  ׅ    ۫   ::        ꒰     AleksㅤorㅤSolo ⠀੭       ֹ      ̹ ̜ㅤ}$$
 
-꒰ ⋆ search “rienslove” 4 more . 𓆩♡𓆪  }$$ </p>
+   $${\color{#D8DCE2}.            ——  16yoㅤ.ㅤSys  .ㅤAlexander Kin ·̩͙ }$$
+       
+  $${\color{#D8DCE2}        ၇ৎㅤ˖ㅤ࣪ㅤISTPㅤㅤﾉㅤㅤSP/SOㅤ5W4ㅤ514 }$$
+          
+ $${\color{#D8DCE2}              HyㅤノㅤHym }$$
+
+ </p>
 </details>
 
 

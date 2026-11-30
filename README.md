@@ -43,16 +43,17 @@
 </details>
 
 <h1 align="center">$${\color{#712D2F}"ㅤAㅤsnakeㅤeatingㅤitsㅤtailㅤ" }$$</h1>
- <p align="center"> $${\color{#712D2F}"          willㅤalwaysㅤbendㅤ" }$$</summary>
- 
-                                                   
+<details>
+  <summary> $${\color{#712D2F}"          willㅤalwaysㅤbendㅤ" }$$</summary>                                                   
 <p align="center">
 
-[Rentry](https://rentry.co/TzarAlexanderI) • [ATABOOK](https://fourthcoalition.atabook.org)
+<p align="center"> $${\color{#712D2F}   RENTRYㅤ}$$ • https://rentry.co/TzarAlexanderI  
+  <p align="center"> $${\color{#712D2F}   ATABOOKㅤ}$$ • https://fourthcoalition.atabook.org
+  <p align="center"> $${\color{#712D2F}   PRNSㅤCCㅤ}$$ • https://pronouns.cc/@RussianEmpire
 
 </p>
 
- ART BY FREAKYZIAA ON TIKTOK !!
+ <p align="center"> $${\color{#712D2F}    ARTㅤBYㅤFREAKYZIAAㅤONㅤTIKTOKㅤ!! ㅤ}$$
 
  <p align="center">
   <img width="300" height="300" src="https://github.com/FourthCoalition/FourthCoalition/blob/main/Untitled117_20261128190214.png?raw=true/460/300">
